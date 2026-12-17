@@ -21,3 +21,10 @@ a.community-tab{text-decoration:none}
 .tab-dan{border-top:6px solid #6d4c9f}.tab-ka{border-top:6px solid #d97b3f}.tab-zhuo{border-top:6px solid #b04a3a}.tab-jun{border-top:6px solid #35508f}.tab-luan{border-top:6px solid #2e7d43}
 .pron-banner{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:16/10;border-radius:18px;margin-bottom:16px;color:#fff;font-size:1.9rem;font-weight:800;letter-spacing:.02em;text-align:center;padding:12px;box-sizing:border-box}
 .banner-dan{background:linear-gradient(135deg,#4b3573,#7a5aa8)}.banner-ka{background:linear-gradient(135deg,#c25e2e,#e89a5a)}.banner-zhuo{background:linear-gradient(135deg,#8f3527,#c96a55)}.banner-jun{background:linear-gradient(135deg,#24365f,#4a6aa8)}.banner-luan{background:linear-gradient(135deg,#256b38,#4c9a5f)}
+.community-tab.is-active{box-shadow:0 10px 28px rgba(69,80,46,.22);transform:translateY(-2px)}
+.community-tab.tab-dan.is-active{background:#6d4c9f;border-color:#6d4c9f;color:#fff}
+.community-tab.tab-ka.is-active{background:#d97b3f;border-color:#d97b3f;color:#fff}
+.community-tab.tab-zhuo.is-active{background:#b04a3a;border-color:#b04a3a;color:#fff}
+.community-tab.tab-jun.is-active{background:#35508f;border-color:#35508f;color:#fff}
+.community-tab.tab-luan.is-active{background:#2e7d43;border-color:#2e7d43;color:#fff}
+.community-tab.is-active span{color:rgba(255,255,255,.85)}
